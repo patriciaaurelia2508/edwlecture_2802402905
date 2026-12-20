@@ -1,7 +1,7 @@
 # Data Warehouse Architecture & Analytics: Olist Brazilian E-Commerce
 
 Final term project for **ISYS6932003 Enterprise Data Warehouse** (School of Information Systems, Business Analytics, BINUS University, 2026/2027 Odd).  
-Patricia Aurelia, 2802402905.
+Patricia Aurelia - 2802402905.
 
 The project builds an end-to-end data warehouse for an e-commerce retail marketplace (Case 1: Sales, Customers & Logistics) from the real, anonymized records of the **Olist Brazilian E-Commerce** public dataset (analytical prototype snapshot: **May 2018, 85 order items**). It goes from raw source files to a 3NF operational database (`Olist_OLTP`), an ETL load process, a Star Schema data warehouse (`Olist_DW`), two independent departmental OLAP cubes, and an interactive Microsoft Excel BI prototype with an Executive Dashboard.
 
